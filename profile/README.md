@@ -4,8 +4,8 @@
 
 <h3 align="center">Graphite</h3>
 
-<p align="center">An Apple Pencil-first study app for your Obsidian vault, on iPad, iPhone and Mac.<br>
-Notes, handwriting, PDFs and lecture recordings, kept as ordinary files you own.</p>
+<p align="center">A fast, native note-taking app for your Markdown notes and PDFs, on iPad, iPhone and Mac, with Apple Pencil drawing and PDF annotation on the iPad. Ordinary files, so an Obsidian vault opens as it is.
+</p>
 
 <p align="center">
   <a href="https://github.com/Graphite-Note/Graphite">Source</a> ·
